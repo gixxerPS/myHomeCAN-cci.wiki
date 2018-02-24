@@ -8,7 +8,7 @@ While standing in the directory with the bootloader.hex file...
 `sudo python bootloader.py -p /dev/ttyUSB0  -f ../myHomeCAN-cci/Debug/myHomeCan_cci.hex -i 0xFF`
 
 ### Flash application
-`sudo avrdude -pm64 -cjtag3 -Pusb -U lfuse:w:0xFF:m -U hfuse:w:0x19:m -U efuse:w:0xFF:m && sudo  avrdude -pm64 -cjtag3 -Pusb -Uflash:w:myHomeCan_cci.hex:a`
+`sudo avrdude -pm64 -cjtag3 -Pusb -U lfuse:w:0xFF:m -U hfuse:w:0x18:m -U efuse:w:0xFF:m && sudo  avrdude -pm64 -cjtag3 -Pusb -Uflash:w:myHomeCan_cci.hex:a`
 
 ### Using python api from mhs with 'Tiny-CAN I-XL' can converter
 `sudo python send_receive_sample.py  -b 125`
