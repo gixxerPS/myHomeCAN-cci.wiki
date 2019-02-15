@@ -10,6 +10,9 @@ While standing in the directory with the bootloader.hex file...
 ### Flash application
 `sudo avrdude -pm64 -cjtag3 -Pusb -U lfuse:w:0xFF:m -U hfuse:w:0x18:m -U efuse:w:0xFF:m && sudo  avrdude -pm64 -cjtag3 -Pusb -Uflash:w:myHomeCan_cci.hex:a`
 
+### Flash application without deleting preflashed bootloader
+`sudo  avrdude -D -pm64 -cjtag3 -Pusb -Uflash:w:myHomeCan_cci.hex:a`
+
 ### Using python api from mhs with 'Tiny-CAN I-XL' can converter
 `sudo python send_receive_sample.py  -b 125`
 Output:
